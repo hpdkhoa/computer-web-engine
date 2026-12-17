@@ -7,7 +7,6 @@
 
 > **Machine use only until the results are out.**
 > Agents and scripts drive this engine. It is not a ready engine for people to use yet.
-> The owner's words: "the purpose of this engine is using for machine only til result is out".
 
 ## What it is
 
